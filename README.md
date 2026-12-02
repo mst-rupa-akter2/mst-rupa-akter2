@@ -1,43 +1,43 @@
- # Hi 👋, I'm Rupa Akter
+\<div align="center">
+
+# 👋 Hi, I'm Rupa Akter
 
 ### 🎓 CSE Student | Software Developer | Data Science Enthusiast
 
-Welcome to my GitHub profile!
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Development;Exploring+AI+%26+Data+Science;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Development;Exploring+AI+%26+Data+Science;Always+Learning+New+Technologies)" alt="Typing SVG" />
 
-I am a Computer Science and Engineering student at Southeast University, passionate about software development, problem-solving, and exploring the world of Artificial Intelligence and Data Science.
-
-I enjoy learning new technologies and building practical projects that solve real-world problems.
+\</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Studying Computer Science & Engineering at Southeast University
+- 🎓 Computer Science and Engineering student at **Southeast University**
 - 💻 Interested in Software Development and Backend Development
 - 📊 Exploring Data Science, Artificial Intelligence and Machine Learning
 - 🌱 Currently learning Java, Spring Boot and Python
-- 🚀 Building academic and personal projects
-- 🎯 Goal: To grow as a skilled Software Engineer and AI professional
+- 🚀 Passionate about building practical software projects
+- 🎯 Goal: To become a skilled Software Engineer and AI professional
 
 ---
 
-## 🛠️ Languages and Tools
+## 🛠️ Languages and Technologies
 
-**Programming Languages**
+\<div align="center">
 
-- Java
-- Python
-- SQL
-- HTML
-- CSS
-- JavaScript
+### Programming Languages
 
-**Frameworks & Technologies**
+\<img src="[https://skillicons.dev/icons?i=java,python,html,css,js](https://skillicons.dev/icons?i=java,python,html,css,js)" />
 
-- Spring Boot
-- MongoDB
-- MySQL
-- Git & GitHub
+### Frameworks and Database
+
+\<img src="[https://skillicons.dev/icons?i=spring,mongodb,mysql](https://skillicons.dev/icons?i=spring,mongodb,mysql)" />
+
+### Tools
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea](https://skillicons.dev/icons?i=git,github,vscode,idea)" />
+
+\</div>
 
 ---
 
@@ -49,7 +49,7 @@ A smart learning platform that helps users identify skill gaps and find suitable
 
 **Technologies:** Java, Spring Boot, MongoDB, HTML, CSS
 
-🔗 [View Project on GitHub](https://github.com/mst-rupa-akter2/skillpath_application)
+🔗 [**View SkillPath Project**](https://github.com/mst-rupa-akter2/skillpath_application)
 
 ### 2. Cafe Management System
 
@@ -57,18 +57,34 @@ A desktop-based application for managing customers, products, sales, purchases a
 
 **Technologies:** Java, JavaFX, MySQL
 
-### 3. Web Development Projects
+### 3. Web Development Portfolio
 
-Personal web development projects using HTML and CSS.
+Personal web development projects using HTML5 and CSS3.
 
 **Technologies:** HTML5, CSS3
 
 ---
 
-## 📚 Currently Exploring
+## 📊 GitHub Statistics
 
-- Data Science
+\<div align="center">
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=mst-rupa-akter2&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mst-rupa-akter2\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mst-rupa-akter2&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mst-rupa-akter2\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=mst-rupa-akter2&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mst-rupa-akter2\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🌱 Currently Exploring
+
 - Python Programming
+- Data Science
 - Artificial Intelligence
 - Machine Learning
 - Software Engineering
@@ -77,10 +93,19 @@ Personal web development projects using HTML and CSS.
 
 ## 🤝 Connect With Me
 
-- **GitHub:** [mst-rupa-akter2](https://github.com/mst-rupa-akter2)
+\<div align="center">
+
+\<a href="[https://github.com/mst-rupa-akter2](https://github.com/mst-rupa-akter2)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\</div>
 
 ---
 
-⭐ Thanks for visiting my profile!
+\<div align="center">
 
-**Learning, Building, and Growing Every Day! 🌱**
+### ✨ Learning, Building, and Growing Every Day!
+
+⭐ Thank you for visiting my profile!
+
+\</div>
+
