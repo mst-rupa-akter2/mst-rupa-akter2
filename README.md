@@ -1,111 +1,132 @@
-\<div align="center">
+
+<div align="center">
 
 # 👋 Hi, I'm Rupa Akter
 
-### 🎓 CSE Student | Software Developer | Data Science Enthusiast
+### CSE Student | Software Developer | Data Science Enthusiast
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Development;Exploring+AI+%26+Data+Science;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Development;Exploring+AI+%26+Data+Science;Always+Learning+New+Technologies)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+Profile;Java+%26+Spring+Boot+Developer;Exploring+AI+%26+Data+Science;Always+Learning+Something+New" />
 
-\</div>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+</p>
+
+</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Science and Engineering student at **Southeast University**
-- 💻 Interested in Software Development and Backend Development
-- 📊 Exploring Data Science, Artificial Intelligence and Machine Learning
+- 🎓 CSE Student at Southeast University
+- 💻 Interested in Software and Backend Development
 - 🌱 Currently learning Java, Spring Boot and Python
-- 🚀 Passionate about building practical software projects
-- 🎯 Goal: To become a skilled Software Engineer and AI professional
+- 📊 Exploring Artificial Intelligence and Data Science
+- 🚀 Passionate about building practical projects
+- 🎯 Aspiring Software Engineer and AI professional
 
 ---
 
-## 🛠️ Languages and Technologies
+## 🛠️ Technical Skills
 
-\<div align="center">
+<div align="center">
 
 ### Programming Languages
 
-\<img src="[https://skillicons.dev/icons?i=java,python,html,css,js](https://skillicons.dev/icons?i=java,python,html,css,js)" />
+<img src="https://skillicons.dev/icons?i=java,python,html,css,js" />
 
-### Frameworks and Database
+### Frameworks & Database
 
-\<img src="[https://skillicons.dev/icons?i=spring,mongodb,mysql](https://skillicons.dev/icons?i=spring,mongodb,mysql)" />
+<img src="https://skillicons.dev/icons?i=spring,mongodb,mysql" />
 
-### Tools
+### Development Tools
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea](https://skillicons.dev/icons?i=git,github,vscode,idea)" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
 
-\</div>
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. SkillPath – Smart Course Recommendation & Learning Path System
+<div align="center">
 
-A smart learning platform that helps users identify skill gaps and find suitable courses based on their career goals.
+### 1. SkillPath
 
-**Technologies:** Java, Spring Boot, MongoDB, HTML, CSS
+**Smart Course Recommendation & Learning Path System**
 
-🔗 [**View SkillPath Project**](https://github.com/mst-rupa-akter2/skillpath_application)
+A platform that helps users identify skill gaps and discover suitable courses based on their career goals.
+
+**Tech Stack:** Java | Spring Boot | MongoDB | HTML | CSS
+
+<a href="https://github.com/mst-rupa-akter2/skillpath_application">
+  <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+---
 
 ### 2. Cafe Management System
 
-A desktop-based application for managing customers, products, sales, purchases and inventory.
+A desktop application for managing customers, products, sales, purchases and inventory.
 
-**Technologies:** Java, JavaFX, MySQL
+**Tech Stack:** Java | JavaFX | MySQL
+
+---
 
 ### 3. Web Development Portfolio
 
-Personal web development projects using HTML5 and CSS3.
+Personal web development projects using HTML and CSS.
 
-**Technologies:** HTML5, CSS3
+**Tech Stack:** HTML5 | CSS3
+
+</div>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=mst-rupa-akter2&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mst-rupa-akter2\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mst-rupa-akter2&show_icons=true&theme=tokyonight&hide_border=true" />
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mst-rupa-akter2&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mst-rupa-akter2\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mst-rupa-akter2&layout=compact&theme=tokyonight&hide_border=true" />
 
-\<br/>
+<br/><br/>
 
-\<img src="[https://streak-stats.demolab.com?user=mst-rupa-akter2&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mst-rupa-akter2\&theme=tokyonight\&hide_border=true)" />
+<img width="65%" src="https://streak-stats.demolab.com?user=mst-rupa-akter2&theme=tokyonight&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
-## 🌱 Currently Exploring
+## 🌱 Currently Learning
 
-- Python Programming
-- Data Science
-- Artificial Intelligence
-- Machine Learning
-- Software Engineering
+<div align="center">
+
+`Artificial Intelligence` • `Machine Learning` • `Data Science` • `Python` • `Software Engineering`
+
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/mst-rupa-akter2](https://github.com/mst-rupa-akter2)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/mst-rupa-akter2">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ✨ Learning, Building, and Growing Every Day!
 
-⭐ Thank you for visiting my profile!
+**Thanks for visiting my profile! 💙**
 
-\</div>
-
+</div>
